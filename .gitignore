@@ -1,0 +1,9 @@
+# Ignorer les dossiers avec les images personnelles
+Asma/
+Hind/
+Safae/
+
+# Ignorer toutes les images partout (au cas où)
+*.jpg
+*.jpeg
+*.png
